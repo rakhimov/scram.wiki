@@ -3,7 +3,7 @@
 ## 1. How to reduce the output XML size?
 
  ```bash
- scram /path/to/input/files --no-indent | gzip > output_file.gz
+ scram /path/to/input/files --no-indent | gzip > output_file.xml.gz
  ```
 
  The file compression produces up to 50x smaller file.
